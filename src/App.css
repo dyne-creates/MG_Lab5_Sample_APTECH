@@ -1,0 +1,22 @@
+#home {
+    background-image: url("./assets/university.jpg");
+    background-repeat: no-repeat;
+    background-position:center;
+    background-size: cover;
+    height: 600px;
+}
+#home h1, p{
+    color: white;
+}
+
+@media (max-width: 600px) {
+    #home{
+        height: auto;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+    #home{
+        height: auto;
+    }
+}
